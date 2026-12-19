@@ -1,0 +1,10 @@
+RoiDrive
+Copyright 2026 Josué de Oliveira Júnior (JosueDoRoi)
+
+Este projeto é uma versão modificada do 9Drive (https://github.com/zenhosta/9drive),
+distribuído sob a Licença Apache 2.0. O texto completo da licença está em LICENSE.
+
+Principais modificações:
+- Nome e marca trocados de "9Drive" para "RoiDrive".
+- Pasta do app no Google Drive renomeada para "RoiDrive".
+- Páginas públicas de início e privacidade em docs/ (GitHub Pages).
